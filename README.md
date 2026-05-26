@@ -36,3 +36,26 @@ quem é que mama mais pica
 ela diz que ganha
 mas, não ganha
 quando aparecer o macaco que mama
+
+vou gozar
+se lamber meu rabinho
+croped, usando
+Mona bixa de estilo
+
+um alien que antes não tinha mamado
+Alien X
+pedido de surubão aprovado
+
+dando essa minha bunda além da consciência
+e se quer me comer pega meu pau e pede
+nesse punhetão Bélicos enrabou Serena
+tem um plug aqui dentro doendo mas sem problema
+
+paizão recusa, ter minha bunda dada
+a dos soberanos é grossa
+mas pode ter a pica mamada
+
+é o jeito então...
+Albedo mama igual
+é o jeito então
+comer a vó do Doutor Animal 
